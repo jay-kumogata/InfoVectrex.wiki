@@ -43,6 +43,10 @@ CPUエミュレータのレジスタ，それぞれの命令などを記述し�
 あきばに用事があったので，ついでにLAOXコンピュータ館の前のショップ（3F）で，「ファミ魂家郎」（2,604円）を購入しました．
 そこには，光速船の実機が置いてあったのですが，騒ぐとみっともないので，さりげなく見て，「もうすぐエミュレーションしてあげるからなぁ」と心で想います（意味不明）．
 
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-01.gif" width="320px">
+
+「MC6809Eデータシート(p.1)」より引用
+
 ### 2005-06-16
 
 #### ロード・ストア命令
@@ -55,6 +59,10 @@ CPUエミュレータのレジスタ，それぞれの命令などを記述し�
 #### 算術命令
 
 加算などを実装しました．疲れてきたので，また今度にします．
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-02.gif" width="320px">
+
+「MC6809Eデータシート(p.2)」より引用
 
 ### 2005-07-13
 
@@ -94,6 +102,10 @@ Hフラグ，Vフラグ，Cフラグについては，命令毎に変更され�
 _(2021-10-16) エミュレータを開発していると，仕様書上でも動作が不明なことが時々あります．_
 _その場合は，暫定的に実装しておいて，後日問題があった場合には修正していくことで，精度(Accuracy)を改善できます．_
 
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-03.gif" width="320px">
+
+「MC6809Eデータシート(p.3)」より引用
+
 ### 2005-07-17
 
 このように，少しずつ6809エミュレータを書いていると，ブロックを積み上げているような楽しさがありますね．
@@ -110,6 +122,10 @@ _その場合は，暫定的に実装しておいて，後日問題があった�
 前回と比較して，8ビットの論理演算（AND，OR，EOR），インクリメント，ディクリメント命令を実装しました．
 次は，比較命令，分岐命令辺りに，着手したいです．
 
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-04.gif" width="320px">
+
+「MC6809Eデータシート(p.4)」より引用
+
 ### 2005-07-18
 
 本日は，数命令を実装しました．
@@ -118,6 +134,10 @@ _その場合は，暫定的に実装しておいて，後日問題があった�
 
 8ビットのシフト演算（ASL，ASR），補数演算，クリア命令を実装しました．
 次回は，シフト演算（残），比較命令，分岐命令に，着手したいです．
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-05.gif" width="320px">
+
+「MC6809Eデータシート(p.5)」より引用
 
 ### 2005-07-21
 
@@ -156,6 +176,10 @@ _不明な場合は，読み飛ばしてください．_
 
 _(2021-10-16) 参考として，MC6809Eの[データシート](http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/)を共有します．_
 
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-06.gif" width="320px">
+
+「MC6809Eデータシート(p.6)」より引用
+
 ### 2005-07-30
 
 #### 作業概要
@@ -168,11 +192,18 @@ _(2021-10-16) 参考として，MC6809Eの[データシート](http://www.zimmer
 
 2ヶ月 x 4週間 x 8時間 = 32時間
 
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-07.gif" width="320px">
+
+「MC6809Eデータシート(p.7)」より引用
 
 ### 2005-08-01
 
 #### 本日の作業内容
 
 分岐命令（長分岐），絶対ジャンプ命令を実装しました．
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-08.gif" width="320px">
+
+「MC6809Eデータシート(p.8)」より引用
 
 以上
