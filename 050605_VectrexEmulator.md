@@ -278,6 +278,54 @@ _実務で使うことがあるかは不明です．_
 
 #### 作業概要
 
-本日は、16ビット系の演算を実装しました。具体的には、ST[DUSXY]命令、LD[USXY]命令を実装しました。
+本日は、16ビット系の演算を実装しました。
+具体的には、ST[DUSXY]命令、LD[USXY]命令を実装しました。
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-12.gif" width="320px">
+
+「MC6809Eデータシート(p.12)」より引用
+
+### 2005-09-19
+
+#### 作業概要
+
+本日は、16ビット系の演算を実装しました。
+具体的には、CMP[DUSXY]命令、ABX命令を実装しました。
+
+#### 進捗しない理由
+
+最近、あまり進捗していません。
+実は、J2ME(Java 2 Micro Edition)向けに、UPnPスタックを書いていているのが、楽しくなって、そちらに時間を割いているためです。
+まとまったら、リリースします。
+
+_(2021-10-22) その後に，リリースされた形跡はありません．_
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-13.gif" width="320px">
+
+「MC6809Eデータシート(p.13)」より引用
+
+### 2005-09-22
+
+#### 作業概要
+
+本日は、割り込み関連を実装しました。
+具体的には、RESET、NMI、FIRQ、IRQ処理、RTI命令を実装しました。
+次回は、ソフトウェア割り込みを実装予定です。
+そこまでいけば、すべての機能を実装したことになるので、光速船のサンプルアプリを使って、6809の検証を始めます。
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-14.gif" width="320px">
+
+「MC6809Eデータシート(p.14)」より引用
+
+### 2005-09-23
+
+本日は、ソフトウェア割り込み関連を実装しました。
+具体的には、SWI、SWI2、SWI3、CWAI、SYNC命令を実装しました。
+これで、6809の機能は、すべて実装が、完了しました。
+これから、1命令ずつ、検証をしていきます。
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-15.gif" width="320px">
+
+「MC6809Eデータシート(p.15)」より引用
 
 以上
