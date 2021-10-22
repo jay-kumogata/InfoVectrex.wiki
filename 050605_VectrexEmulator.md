@@ -456,4 +456,19 @@ InfoKousokusenも考えたのですが。
 
 （この続きは、調査報告（その2）に記述します）
 
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-21.gif" width="320px">
+
+「MC6809Eデータシート(p.21)」より引用
+
+### 2005-10-16
+
+#### 作業概要
+
+本日は、6522A VIAチップについて、レジスタとそれらを操作するためのマクロを記述しました。明日は、タイマー等の実際の動作について記述したいと思います。調査報告（その２）は、また別途します。
+
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-22.gif" width="320px">
+
+「MC6809Eデータシート(p.22)」より引用
+
 以上
