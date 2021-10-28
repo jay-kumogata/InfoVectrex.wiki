@@ -43,7 +43,7 @@ CPUエミュレーション
 あきばに用事があったので，ついでにLAOXコンピュータ館の前のショップ（3F）で，「ファミ魂家郎」（2,604円）を購入しました．
 そこには，光速船の実機が置いてあったのですが，騒ぐとみっともないので，さりげなく見て，「もうすぐエミュレーションしてあげるからなぁ」と心で想います（意味不明）．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-01.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-01.gif" width="320px"/>
 
 「MC6809Eデータシート(p.1)」より引用
 
@@ -60,7 +60,7 @@ CPUエミュレーション
 
 加算などを実装しました．疲れてきたので，また今度にします．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-02.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-02.gif" width="320px"/>
 
 「MC6809Eデータシート(p.2)」より引用
 
@@ -102,7 +102,7 @@ Hフラグの謎
 _(2021-10-16) エミュレータを開発していると，仕様書上でも動作が不明なことが時々あります．_
 _その場合は，暫定的に実装しておいて，後日問題があった場合には修正していくことで，精度(Accuracy)を改善できます．_
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-03.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-03.gif" width="320px"/>
 
 「MC6809Eデータシート(p.3)」より引用
 
@@ -122,7 +122,7 @@ _その場合は，暫定的に実装しておいて，後日問題があった�
 前回と比較して，8ビットの論理演算（AND，OR，EOR），インクリメント，ディクリメント命令を実装しました．
 次は，比較命令，分岐命令辺りに，着手したいです．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-04.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-04.gif" width="320px"/>
 
 「MC6809Eデータシート(p.4)」より引用
 
@@ -135,7 +135,7 @@ _その場合は，暫定的に実装しておいて，後日問題があった�
 8ビットのシフト演算（ASL，ASR），補数演算，クリア命令を実装しました．
 次回は，シフト演算（残），比較命令，分岐命令に，着手したいです．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-05.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-05.gif" width="320px"/>
 
 「MC6809Eデータシート(p.5)」より引用
 
@@ -176,7 +176,7 @@ _不明な場合は，読み飛ばしてください．_
 
 _(2021-10-16) 参考として，MC6809Eの[データシート](http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/)を共有します．_
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-06.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-06.gif" width="320px"/>
 
 「MC6809Eデータシート(p.6)」より引用
 
@@ -192,7 +192,7 @@ _(2021-10-16) 参考として，MC6809Eの[データシート](http://www.zimmer
 
 2ヶ月 x 4週間 x 8時間 = 32時間
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-07.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-07.gif" width="320px"/>
 
 「MC6809Eデータシート(p.7)」より引用
 
@@ -202,7 +202,7 @@ _(2021-10-16) 参考として，MC6809Eの[データシート](http://www.zimmer
 
 分岐命令（長分岐），絶対ジャンプ命令を実装しました．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-08.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-08.gif" width="320px"/>
 
 「MC6809Eデータシート(p.8)」より引用
 
@@ -221,7 +221,7 @@ _アーキテクチャの美しさは，その後の68000にも受け継がれ�
 
 PSH命令，PUL命令，JSR命令，RTS命令等を実装しました．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-09.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-09.gif" width="320px"/>
 
 「MC6809Eデータシート(p.9)」より引用
 
@@ -260,7 +260,7 @@ _実務で使うことがあるかは不明です．_
 今回で，8ビット演算系は，ほぼ終了です．
 次回は，16ビット系（そんなに多くない），割り込み処理を実行する予定です．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-10.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-10.gif" width="320px"/>
 
 「MC6809Eデータシート(p.10)」より引用
 
@@ -270,7 +270,7 @@ _実務で使うことがあるかは不明です．_
 
 本日は，16ビット系の演算を実装しました．具体的には，LDD命令，ADDD命令，SUBD命令などを実装しました．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-11.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-11.gif" width="320px"/>
 
 「MC6809Eデータシート(p.11)」より引用
 
@@ -281,7 +281,7 @@ _実務で使うことがあるかは不明です．_
 本日は，16ビット系の演算を実装しました．
 具体的には，ST[DUSXY]命令，LD[USXY]命令を実装しました．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-12.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-12.gif" width="320px"/>
 
 「MC6809Eデータシート(p.12)」より引用
 
@@ -300,7 +300,7 @@ _実務で使うことがあるかは不明です．_
 
 _(2021-10-22) その後に，リリースされた形跡はありません．_
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-13.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-13.gif" width="320px"/>
 
 「MC6809Eデータシート(p.13)」より引用
 
@@ -313,7 +313,7 @@ _(2021-10-22) その後に，リリースされた形跡はありません．_
 次回は，ソフトウェア割り込みを実装予定です．
 そこまでいけば，すべての機能を実装したことになるので，光速船のサンプルアプリを使って，6809の検証を始めます．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-14.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-14.gif" width="320px"/>
 
 「MC6809Eデータシート(p.14)」より引用
 
@@ -326,7 +326,7 @@ _(2021-10-22) その後に，リリースされた形跡はありません．_
 これで，6809の機能は，すべて実装が，完了しました．
 これから，1命令ずつ，検証をしていきます．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-15.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-15.gif" width="320px"/>
 
 「MC6809Eデータシート(p.15)」より引用
 
@@ -344,7 +344,7 @@ _(2021-10-22) その後に，リリースされた形跡はありません．_
 
 明日は，100クロック以降を検証します．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-16.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-16.gif" width="320px"/>
 
 「MC6809Eデータシート(p.16)」より引用
 
@@ -360,7 +360,7 @@ _(2021-10-22) その後に，リリースされた形跡はありません．_
 
 来週は，2200クロック以降を検証します．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-17.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-17.gif" width="320px"/>
 
 「MC6809Eデータシート(p.17)」より引用
 
@@ -379,7 +379,7 @@ InfoKousokusenも考えたのですが．
 - インデックスアドレッシングでの5ビットオフセット処理を修正
 - CMP[AB]命令のキャリフラグ処理を修正
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-18.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-18.gif" width="320px"/>
 
 「MC6809Eデータシート(p.18)」より引用
 
@@ -409,7 +409,7 @@ InfoKousokusenも考えたのですが．
 
 - 修正点なし
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-19.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-19.gif" width="320px"/>
 
 「MC6809Eデータシート(p.19)」より引用
 
@@ -421,7 +421,7 @@ InfoKousokusenも考えたのですが．
 
 - 修正点なし
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-20.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-20.gif" width="320px"/>
 
 「MC6809Eデータシート(p.20)」より引用
 
@@ -456,7 +456,7 @@ InfoKousokusenも考えたのですが．
 
 （この続きは，調査報告（その2）に記述します）
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-21.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-21.gif" width="320px"/>
 
 「MC6809Eデータシート(p.21)」より引用
 
@@ -466,7 +466,7 @@ InfoKousokusenも考えたのですが．
 
 本日は，6522A VIAチップについて，レジスタとそれらを操作するためのマクロを記述しました．明日は，タイマー等の実際の動作について記述したいと思います．調査報告（その２）は，また別途にします．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-22.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-22.gif" width="320px"/>
 
 「MC6809Eデータシート(p.22)」より引用
 
@@ -480,7 +480,7 @@ T2の方は，システムクロックに同期するものと，PB6に同期す
 
 来週は，ベクトル描画器に値を設定するところなどを，実装する予定です．課題としては，CPUと6522Aの同期をどうするかということです．やはり，ベクトル描画器を中心に，6522A，CPUを制御するモデルの方が，よいのかもしれないです．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-23.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-23.gif" width="320px"/>
 
 「MC6809Eデータシート(p.23)」より引用
 
@@ -509,7 +509,7 @@ VGは，ビームを動かす目標を，Xレジスタ，Yレジスタ（6809の
 
 この段階で，1画面分のエミュレーションに挑戦してみました．画面上にはなにも現れませんが，Xレジスタ，Yレジスタに書き込まれる値で，画面が想像できると思います．
 
-<img src="http://www.playvectrex.com/designit/chrissalo/coord.gif" width="320px">
+<img src="http://www.playvectrex.com/designit/chrissalo/coord.gif" width="320px"/>
 
 「PlayVectrex.com」より転載
 
@@ -552,7 +552,7 @@ VGは，ビームを動かす目標を，Xレジスタ，Yレジスタ（6809の
 
 画面にはかけていませんが，ビームが動き出しましたよ！！
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-24.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-24.gif" width="320px"/>
 
 「MC6809Eデータシート(p.24)」より引用
 
@@ -567,7 +567,7 @@ _3月までは，ネットワーク科学という学問にはまって，ほぼ
 
 光速船エミュは，6809を書き終わった時点で，楽しみのピークを過ぎてしまったので，ペンディングです．6809のところまでをリリースするかもです．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-25.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-25.gif" width="320px"/>
 
 「MC6809Eデータシート(p.25)」より引用
 
@@ -586,7 +586,7 @@ _また，同じ時期に，ネットワーク科学という新しい分野に�
 
 ぐらいまで作りました．そこで，複雑系の本とかを調べ始めたりして，さぼってたのですが，今日，また，気まぐれでいじりました．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-26.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-26.gif" width="320px"/>
 
 「MC6809Eデータシート(p.26)」より引用
 
@@ -626,7 +626,7 @@ JR-100のコントローラも，R6522だったのですね．
 
 メガドライブの方は，しばらくお休みです．まず，R6522をなんとかしましょう．
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-27.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-27.gif" width="320px"/>
 
 「MC6809Eデータシート(p.27)」より引用
 
@@ -647,7 +647,7 @@ JR-100のコントローラも，R6522だったのですね．
 
 ただ，光速船では，使われてないと思います．（その２９へ続く）
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-28.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-28.gif" width="320px"/>
 
 「MC6809Eデータシート(p.28)」より引用
 
@@ -669,7 +669,7 @@ JR-100のコントローラも，R6522だったのですね．
 |2006/4/28|* Port B修正（書き込み，読み込み）|書き込み時，読み込み時の動作をコーディングしました．DDRBの結果が反映されるようにとか，ORB/INBなどの動作もより正確にしました．|
 |2006/4/29|* Port A修正（書き込み，読み込み）|同上です．|
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-29.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-29.gif" width="320px"/>
 
 「MC6809Eデータシート(p.29)」より引用
 
@@ -683,7 +683,7 @@ GW1日目の進捗は，以下の通りです．
 |----|----|----|
 |2006/5/3|* シフトレジスタ（SR）モード#6<br>* シフトレジスタ（SR）モード#0|モード#0は，SR Disableなので，なにもしなくてもOKでした．<br>光速船で，使われているのが，モード#6で，O2クロックに同期して，shift outするモードです．O2クロックとは，システムクロックです．詳細は，省きますが，実際には，O2クロックの1/2の速度で，シフトが起こります（2クロックに1回）．そして，shift outなので，最上位ビットが，1の時には，~BLANKをHIに，0の時には，LOWに変化させます．|
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-30.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-30.gif" width="320px"/>
 
 「MC6809Eデータシート(p.30)」より引用
 
@@ -695,7 +695,7 @@ GW1日目の進捗は，以下の通りです．
 |----|----|----|
 |2006/5/5|* シフトレジスタ（SR）モード#2<br>* シフトレジスタ（SR）タイミング修正<br>* モード#1，#3，#4，#5，#7残|モード#2は，モード#6のshift outをshift inするだけで，すぐに実装できました．モード#2，#6のタイミングが，ずれていたので，修正しました．<br>モード#1，#3，#4，#5，#7は，T2の下位バイト（ラッチ）をカウンタにして，シフトするというモードなのですが，光速船では出てこないので，とりあえず残にしておきます．|
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-31.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-31.gif" width="320px"/>
 
 「MC6809Eデータシート(p.31)」より引用
 
@@ -707,7 +707,7 @@ GW1日目の進捗は，以下の通りです．
 |----|----|----|
 |2006/5/7|* IFR修正（書き込み，読み込み，IRQピン対応）<br>* IER修正（書き込み，読み込み）<br>* SR割り込みフラグ動作修正<br>|R6522のドキュメントの最後にあるINTERRUPT OPERATIONの章に書いてある内容を実装しました．CA1，CA2，CB1，CB2のACTIVE EDGEの時に，割り込みフラグがセットされる部分は，多分，光速船では使われないと思い，残にしました．<br>これで，R6522は，残になっている部分を除いて，すべて実装完了しました．GW中に，ここまでと思っていたので，最低限は終了しました．来週は，ベクトル生成器の実装をすすめます．|
 
-<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-32.gif" width="320px">
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-32.gif" width="320px"/>
 
 「MC6809Eデータシート(p.32)」より引用
 
@@ -816,8 +816,9 @@ DACは，このポート上にある値であれば，どんなものでも出�
 
 DACは，ベクトル部において，最も重要なパーツです．DACは，6522のポートAに直接接続されています（ポートAをセットアップ，書き込みする詳細な方法については，6522Aの記述を見て下さい）．DACは，8ビットのデジタル値を取り，その値に比例したアナログ信号へ変換します．
 
-	DAC出力電圧 = ( ポートA - オフセット ) x 定数
-	DAC出力電圧は，?.??ボルト単位で，+?.??ボルトから-?.??ボルトの値域を保持
+	DAC出力ボルト = ( ポートA - オフセット ) x 定数
+
+DACの出力は，?.??ボルト単位で，+?.??ボルトから-?.??ボルトの値域を持ちます．
 
 DACにはイネーブル制御が存在しないので，入力された値は，すべて変換されることに注意して下さい．DACの出力は，マルチプレクサへの入力，および，X軸の積分器の入力へ接続されています．DACへの入力であるポートAは，AY-3-8192にも接続されているので，サウンドチップへの書き込み時には，BLANK，RAMP信号のいずれか/両方が，アクティブ化しないように注意して下さい．さもなければ，CRT全体にごみを描画してしまうかもしれません．
 
@@ -835,5 +836,66 @@ DACの出力は，マルチプレクサの入力へつながっています（�
 |1 - |X軸，Y軸積分器のオフセット|訳注：上記の式のオフセットのことです|
 |2 - |Z軸（ベクトル輝度）レベル|訳注：ベクトルの明るさのことです|
 |3 - ||訳注：動作を正しく理解していないので，訳していません|
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-33.gif" width="320px"/>
+
+「MC6809Eデータシート(p.33)」より引用
+
+### 2006-05-20
+
+技術情報
+
+前回（その３６）に引き続きで，ポイントになるところを訳しました．
+
+- Vectrex HP3000 Programming Notes
+
+日本語訳
+
+X軸積分器，Y軸積分器（アナログ）
+
+それぞれの積分器への入力の前に，アナログスイッチが存在します．このスイッチは，6522AのポートBのビット7から出ているRAMP信号に接続しています．スイッチが閉じている（RAMP=0）時には，積分器は入力されている値を積分していきます．RAMPが非アクティブ化され，スイッチが開くと，積分動作は行なわれず，積分器は現在の値を保持し続けます（ZERO機能を見て下さい）．出力は，以下のような形式にしたがいます．
+
+	出力値Vout = ( -1 / CxR ) ∫( 入力値Vin - オフセット値Voffset ) dT + 定数
+
+X軸，Y軸積分器については，R=10000，C=0.01x10E-6となります．
+
+この値を代入すると，以下の通りです．
+
+	出力値Vout = - ((10000 x (入力値Vin-オフセット値Voffset) x 積分時間) + 初期値)
+
+最大偏向電圧を+5Vから-5Vと仮定すると，ビームの動きを計算できる．これは，常に，前回のビーム位置からの相対的な動きです．したがって，ビームがどこに位置しているかを確認するためには，まず積分器をゼロ（ZERO）にすることでしか，確実に0,0に位置していることが確認できません．
+
+	入力値（整数）IntInput  = (DAC値 - 128) * (10/256)
+	オフセット値（整数）IntOffset = (DAC値 - 128) * (10/256)
+
+ここで，10/256は，最大の振幅が10ボルトとし，それを256ステップで分割して求められます．したがって，1ステップは，10/256ボルトです．-128するのは，DAC値をプラス／マイナスの値に変換するためです．
+
+	⊿X = - ((10000 x (IntInput-IntOffset) x 移動時間RAMPtime) 
+	(or Y)
+	X = X + ⊿X
+
+光速船で利用できるスクリーン領域を8インチ（20.3センチ）と仮定します．これが，10ボルトの振幅と同じになります．
+
+（訳注：仕様と直接関係ないため，訳していません）
+
+	X軸の位置 = X (ボルト) * 2.03 (センチ/ボルト)
+	(or Y)
+
+この値は，またスクリーンの中心を0,0として参照しています．
+
+積分器への電力供給は，+5ボルトから-5ボルトのアナログの電力供給です．いかに長く積分したとしても，供給限界を超えることはできません．つまり，非常に長く積分した時には，積分器は飽和します．大抵，積分時間，つまり，RAMP信孫がアクティブになっている時間は，とても短くて，マイクロ秒かミリ秒のオーダーです．
+
+では，振幅のすべて（10ボルト）を移動するのには，どのぐらい時間がかかるのでしょうか．オフセット値=0，初期値=0，飽和なしと仮定します．
+
+	10 = - 10000 x -10 x 積分時間
+	積分時間 = 100μs=0.1ms
+
+これは，画面の一方からもう一方までにまたがる，最大のベクトルを描画するものです．
+
+	出力値Vout = X軸，Y軸の両方において-5Vから+5V
+
+<img src="http://www.zimmers.net/anonftp/pub/cbm/documents/chipdata/6809/6809-34.gif" width="320px"/>
+
+「MC6809Eデータシート(p.34)」より引用
 
 以上
