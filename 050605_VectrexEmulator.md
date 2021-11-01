@@ -756,7 +756,7 @@ _それまでの地味な作業が報われて，リリースが見える瞬間�
 実機の起動画面（左）が，[ネット上](http://vectrex.takuranke.com/vectrex_info.html)にありました．開発中のエミュレータのスクリーンショット（右）と比較してみましょう．
 
 <img src="http://vectrex.takuranke.com/pic/etc/KOUSOKUSEN_STARTUP.jpg" width="320px" />
-<img src="http://infones.up.seesaa.net/kousokusen_060514.PNG" width="320px" height="446px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060514_1.PNG" width="320px" height="446px" />
 
 技術情報
 
@@ -902,9 +902,9 @@ X軸，Y軸積分器については，R=10000，C=0.01x10E-6となります．
 
 スクリーンショット（左から，No.1，2，3）
 
-<img src="http://infones.up.seesaa.net/kousokusen_060521_1.PNG" width="320px" />
-<img src="http://infones.up.seesaa.net/kousokusen_060521_2.PNG" width="320px" />
-<img src="http://infones.up.seesaa.net/kousokusen_060521_3.PNG" width="320px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060521_1.PNG" width="320px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060521_2.PNG" width="320px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060521_3.PNG" width="320px" />
 
 No.1，2までは，実機と同じ画面なので，問題ありません．ただ，No.3で画面上部に0が表示されるのは，実機と異なります．実機では，Player 1と表示されます．この時点で，コントローラの接続状況等を確認しているのかもしれないですが，正しくエミュレーションできていないので，次の画面へ遷移できていません．
 
@@ -929,8 +929,8 @@ No.1，2までは，実機と同じ画面なので，問題ありません．た
 
 スクリーンショット（左から，No.4，5）
 
-<img src="http://infones.up.seesaa.net/kousokusen_060527_1.PNG" width="320px" />
-<img src="http://infones.up.seesaa.net/kousokusen_060527_2.PNG" width="320px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060527_1.PNG" width="320px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060527_2.PNG" width="320px" />
 
 コントローラ処理を追加，CPUバグを修正しました．それにより，No.4，5の画面が表示されました．しかし，No.5直後に，画面がブラックアウトします．CPUバグの可能性を疑っています．
 
@@ -948,8 +948,8 @@ No.1，2までは，実機と同じ画面なので，問題ありません．た
 
 スクリーンショット（左から，No.4，5）
 
-<img src="http://infones.up.seesaa.net/kousokusen_060527_1.PNG" width="320px" />
-<img src="http://infones.up.seesaa.net/kousokusen_060527_2.PNG" width="320px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060527_1.PNG" width="320px" />
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060527_2.PNG" width="320px" />
 
 今週は，IP unreachableな環境にいたため，進捗はゼロです．寂しいので，先週のスクリーンショットを再掲しておきます．
 
@@ -978,5 +978,113 @@ _(2021-10-30) 当時は，smartphoneもなかったので，旅行等に出か�
 この信号は，CRTのZ座標（輝度）を制御しています．この信号は，マルチプレクサをZ座標の設定にし，DACへ値を書き込むことでセットできます．また，この信号は，サンプル＆ホールド回路に接続されているので，マルチプレクサを切り離したとしても，値を保持することができます．
 
 積分器と同様に，サンプル＆ホールドも，ゼロに向かってゆっくりと移動するので，ときどき，再書き込みする必要です．もし，一定の明るさで描画したいのであれば，それぞれのオブジェクトを描画するたび，もしくは，画面リフレッシュのたびに，この値を書き込むというのが，よい考えです．もちろん，ベクトルごとに明るさを変えたいのであれば，とにかくそのたびに値を書き込まなければなりません．
+
+### 2006-06-10
+
+技術情報
+
+暇をみて，日本語訳していたものをリリースします．
+
+- Vectrex HP3000 Programming Notes
+
+日本語訳
+
+(7) BLANK (デジタル，アクティブハイ)
+
+CRTビームの輝度を変更せずに，画面上の位置を変更するには，この制御線を利用し，一時的に，Z座標の信号をゼロにできる．このZ座標の信号を非アクティブ化した時には，前の値が復元される．
+
+まとめ
+
+（直接関係ないので，訳さず）
+
+ベクトル描画の方法
+
+いままでの記述を読んだのであれば，すでにベクトル描画についてよい考えが浮かんでいるとはずである．もしくは，本当に，これに興味がないのであれば，ここを飛ばして結構．ベクトル描画の流れを以下に示す．
+
+	ステップ1 BLANKビットを0にセット．スクリーン上にゴミを垂れ流さないようにするためには，これがセットされていなければならない
+	
+	　　　　2 ZEROビットを0にセットし，積分器をクリア
+	
+	　　　　3 RAMPビットを1にセット
+	
+	　　　　4 ZEROビットを1に戻す
+	
+	　　　　5 マルチプレクサを有効にして，Z座標を選択
+	
+	　　　　6 ベクトルの輝度をDAC書き込み
+	
+	　　　　7 X，Y座標の積分器オフセットを選択し，DACに値を書き込む．この値を使うと，X，Y座標を上下左右に動かすことができる
+
+...
+
+### 2006-06-11
+
+スクリーンショット（左から，No.6，7，8，9）
+
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060610_1.PNG)
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060610_2.PNG)
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060610_3.PNG)
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060610_4.PNG)
+
+先々週の予想通り，CPUのバグを直したところ，一通り（No.6，7，8，9），エミュレーションが動くようになりました．実際には，ゲームオーバになって，再度，タイトルが表示されるところまで確認しています．
+
+進捗状況
+
+|日付|概要|詳細|
+|----|----|----|
+|2006/6/10|* CPU: LSRB命令を修正(CK=941，FRAME=1145)|LSRB命令で，処理結果をAレジスタに入れるという馬鹿なバグでした．<br>明日以降は，画面描画処理の高速化，ちらつきを抑える，コントローラ処理の追加をします．そこまでいくと，一応，ゲームが動くレベルになるので，リリースするかもしれません．|
+
+### 2006-06-14
+
+技術情報
+
+暇をみて，日本語訳していたものをリリースします．
+
+- Vectrex HP3000 Programming Notes
+
+日本語訳
+
+ベクトル描画の方法
+
+	--->　　8 この動作が描画（DRAW），もしくは，位置変更（POSITION）のいずれかによって，BLANK線をセットする（訳注：描画の時に，BLANK線をセットする）
+	|
+	|　　　　9 マルチプレクサ上でY座標を選択し，DACに対して，Y方向の速度を書き込み
+	|
+	|　　　　10 マルチプレクサを無効にする
+	|
+	|ループ　11 DACに対して，X方向の速度を書き込み
+	|
+	|　　　　12 RAMP線を1にセット
+	|
+	|　　　　< ここで，ベクトルが描画される >
+	|
+	 ----　　13 RAMP線を0にセット
+	
+	 　　　　< ベクトルが終了 >
+	
+	 　　　　14 CRT上になにも描画しないためには，BLANK線に0をセット
+
+上記のステップは，それぞれのオブジェクト，もしくは，画面全体について，1ループで実行される．EXEC ROMが，どのような動作をしているかは分からないが，私としては，それぞれのオブジェクト毎に，ステップ1-14を実行している．つまり，ループ8-13は，そのオブジェクトのコンポーネント毎の実行する．最後に描画したオブジェクトを参照する（相対座標）よりも，原点を参照する（絶対座標）ほうが，各オブジェクトの位置を確実に決めることができる．もし，ゼロ化をしないと，エラー発生時に，オブジェクトが，ぐらぐらしたり，揺れたりするかもしれない．
+
+### 2006-06-18
+
+スクリーンショット（左から，No.10，11）
+
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060618_1.PNG)
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060618_2.PNG)
+
+キー入力を受け付けるようなったので，ゲームができるようになりました．ただ，画面描画ルーチンが，だめだめなので，画面がちらついてしまいます．
+
+進捗状況
+
+|日付|概要|詳細|
+|----|----|----|
+|2006/6/18|* Win32: Joystick #1の処理を追加<br>* VG: Joystick比較処理を修正（比較結果を保持）|Joystickの比較結果は，ORBに反映しないで，内部で持っていて，ORBの読み込み時に併せて出力するというのが，正解でした．|
+
+今後の予定
+
+あとは，暫定で作った画面描画ルーチンを，作り直しするところが，来週以降です．今日は，サッカーのため，夜はなにもしません．
+
+_(2021-11-01) 当時，男子サッカーの国際試合は，重要なイベントでした．テレビで応援するために，なにもできないという表明だと思います．_
 
 以上
