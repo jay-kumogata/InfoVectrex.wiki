@@ -1258,4 +1258,40 @@ _(2021-11-03) 最後のまとめ資料です．開発としては，ほぼ終了
 - [コンソールエミュレータについて](https://github.com/jay-kumogata/InfoNES/wiki/011021_ConsoleEmulator)（エミュレータ構成法について解説がある）
 - [光速船・Vectrexに関するコラム](http://vectrex.takuranke.com/vectrex_column.html)（ベクタースキャン方式について解説がある）
 
+### 2006-08-15
+
+なぜ，エミュレータ作者は，開発休止を宣言するのか？
+
+謝辞
+
+エミュレータを作れて，本当に幸せだったなと思います．いろいろなものに挑戦したけど，エミュレータ作りは，最も成功したもののひとつでした．成功したものといっていいと思います．
+
+1999年夏，ゆとりのある時間が流れていました．当時，MAMEはもう存在しており，「飛翔鮫」が動くのを見て，驚嘆したことを覚えています．そして，自分でも，ファミコンエミュレータを作ってみることにしました．ベースは，pnesxで，サウンド，マッパ等のサポートを繰り返したものが，InfoNESです．InfoNESは，多くのプラットフォームに移植されました．特に，組み込み系では，強かったです．
+
+ただ，今日に至るまで，nester系には，完敗です．Darren Ranalli氏には，一度お会いしたいと思っています．
+
+いろいろなターゲットにも挑戦してみました．ゲームボーイのInfoGB，スーファミのInfoSNES，ぴゅう太のInfoPyuutaは，移植に近いです．CHIP-8のInfoChip8，光速船のInfoVectrexは，CPUから開発しました．いまの時代に，CPUからエミュレータを作る人は，ほとんどいないと思います．
+
+「そろそろ，潮時だろう．」
+
+InfoVectrexを公開した時に，天からお告げがあったような気がしました．InfoVectrexをもって，しばらく，エミュレータ開発は，お休みしようと思います．あれから，ちょうど7年．エミュレータ開発を通じて，技術的にも，いろいろ勉強したし，いろいろな人と出会えた．特に，移植者の方，エミュレータサイトの方，雑誌関連の方には，この場をかりて感謝したいです．ありがとうございました．
+
+最後に，エミュレータ作者が，よく休止宣言するのをみて，不思議に眺めていた．でも，いまは，その気持ちがなんとなく分かる気がする．
+
+参考資料
+
+- (1) [InfoNES（ファミコン）](https://github.com/jay-kumogata/InfoNES)
+- (2) [InfoGB（ゲームボーイ）](https://github.com/jay-kumogata/InfoGB)
+- (3) [InfoVectrex（光速船）](https://github.com/jay-kumogata/InfoVectrex)
+
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060701_0.PNG)
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060701_1.PNG)
+
+- (4) InfoPyuta（ぴゅう太）
+- (5) [InfoChip8（CHIP-8）](https://github.com/jay-kumogata/InfoChip8)
+- (6) InfoSNES（スーパーファミコン）
+
+_(2021-11-03) InfoPyutaとInfoSNESは，現在は公開中止です．いずれも商用ゲームは動作しません．_
+_また，エミュレータ開発は中止と言いつつも，[PyChip8](https://github.com/jay-kumogata/PyChip8)と[MonadChip8](https://github.com/jay-kumogata/MonadChip8)を開発することになります．_
+
 以上
