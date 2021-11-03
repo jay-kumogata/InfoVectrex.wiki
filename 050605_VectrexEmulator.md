@@ -1135,8 +1135,8 @@ _(2021-11-01) 当時，男子サッカーの国際試合は，重要なイベン
 
 スクリーンショット（左から，No.12，13）
 
-![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060618_1.PNG)
-![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060618_2.PNG)
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060625_1.PNG" width="338px"/>
+<img src="https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060625_2.PNG" width="338px"/>
 
 画面描画ルーチンを書き直しました．1画面分のラインを配列で持ち，画面アップデート時に，その配列を元に，ラインを描画するように変更しました．また，画面アップデートも，裏画面を持つようにしたので，ちらつかなくなりました．太いラインを使うと，遅いので，細いラインに変更しました．
 
@@ -1154,8 +1154,6 @@ _(2021-11-01) 当時，男子サッカーの国際試合は，重要なイベン
 
 ![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060701_0.PNG)
 ![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/kousokusen_060701_1.PNG)
-
-_(2021-11-03) スクリーンショットNo.14，15は，散逸してしまいました．_
 
 線の太さをキー操作で選択できるようしました．ゲームの時は，線を太くすると遅くして，タイトルの時は，線を細くして速くするなどができるようになりました．BIOSゲーム（MINE STORM）で，遊べるようになりました．
 
