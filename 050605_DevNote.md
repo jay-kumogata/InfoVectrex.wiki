@@ -1294,4 +1294,9 @@ InfoVectrexを公開した時に，天からお告げがあったような気が
 _(2021-11-03) InfoPyutaとInfoSNESは，現在は公開中止です．いずれも商用ゲームは動作しません．_
 _また，エミュレータ開発は中止と言いつつも，[PyChip8](https://github.com/jay-kumogata/PyChip8)と[MonadChip8](https://github.com/jay-kumogata/MonadChip8)を開発することになります．_
 
+### 2021-10-28
+
+15年前に執筆した光速船エミュレータ開発記を[GitHub](https://github.com/jay-kumogata/InfoVectrex/wiki/050605_DevNote/)の方に復刻しています．
+「100日後に完成する光速船エミュレータ」のような仕上がりになりました（嘘です）．
+
 以上
