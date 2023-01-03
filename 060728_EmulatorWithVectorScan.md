@@ -43,11 +43,18 @@
 
 ### 参考文献
 
-- [コンソールエミュレータについて](https://github.com/jay-kumogata/InfoNES/blob/master/doc/011021_ConsoleEmulator.md)
+- [1] [コンソールエミュレータについて](https://github.com/jay-kumogata/InfoNES/blob/master/doc/011021_ConsoleEmulator.md)
 （エミュレータ構成法について解説がある）
-- [光速船・Vectrexに関するコラム](http://vectrex.takuranke.com/vectrex_column.html)
+- [2] [光速船・Vectrexに関するコラム](http://vectrex.takuranke.com/vectrex_column.html)
 （ベクタースキャン方式について解説がある）
+- [3] [光速船(Vectrex HP3000)プログラミングノート](http://infones.up.seesaa.net/INTERNAL_J2.TXT)
+- [4] [光速船BIOSソースリスト](http://www.playvectrex.com/designit/chrissalo/BIOS.ASM)
+- [5] [R6522 VERSATILE INTERFACE ADAPTER](http://www.playvectrex.com/designit/chrissalo/via2.htm)
 
 ### 補遺
 
 6809エミュレータを開発する時に，命令を実装する毎に，命令表を蛍光ペンで消していきました．
+以下は，その命令表の写真です．
+
+![](http://infones.up.seesaa.net/M6809_060728_1.JPG)
+![](http://infones.up.seesaa.net/M6809_060728_2.JPG)
