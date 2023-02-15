@@ -56,5 +56,5 @@
 6809エミュレータを開発する時に，命令を実装する毎に，命令表を蛍光ペンで消していきました．
 以下は，その命令表の写真です．
 
-![](http://infones.up.seesaa.net/M6809_060728_1.JPG)
-![](http://infones.up.seesaa.net/M6809_060728_2.JPG)
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/M6809_060728_1.JPG)
+![](https://github.com/jay-kumogata/InfoVectrex/blob/master/screenshots/M6809_060728_2.JPG)
